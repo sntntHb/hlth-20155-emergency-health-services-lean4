@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20155: Specialty Grand Challenge in Emergency Health Services"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20155-emergency-health-services-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - lean4
+  - formal-verification
+  - emergency-health-services
+  - ed-crowding
+  - social-determinants
+  - hlth-20155

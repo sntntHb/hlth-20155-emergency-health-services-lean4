@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20155: Specialty Grand Challenge in Emergency Health Services",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20155: Specialty Grand Challenge: Emergency Health Services (Chan, Front. Disaster Emerg. Med. 2023)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "emergency-health-services",
+    "ed-crowding",
+    "social-determinants",
+    "hlth-20155"
+  ]
+}
